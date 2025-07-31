@@ -44,11 +44,11 @@ class _RecordScreenState extends State<RecordScreen> {
 
   bool _isRecording = false;
   late StreamSubscription<NoiseReading>? _noiseSubscription;
-  late final NoiseMeter _noiseMeter = NoiseMeter(onError);
+  late final NoiseMeter _noiseMeter = NoiseMeter();
 
   void start() async {
     try {
-      _noiseSubscription = _noiseMeter.noiseStream.listen(onData);
+      _noiseSubscription = _noiseMeter.noise.listen(onData, onError: onError);
     } on Exception catch (exception) {
       print(exception);
     }

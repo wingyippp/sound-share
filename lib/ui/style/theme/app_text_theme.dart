@@ -5,54 +5,54 @@ class AppTextTheme {
   static const defaultFontFamily = "Poppins";
 
   static final light = _defaultTheme.merge(const TextTheme(
-    bodyText1: TextStyle(color: AppColors.blueGray),
-    headline3: TextStyle(
+    bodyLarge: TextStyle(color: AppColors.blueGray),
+    displaySmall: TextStyle(
       color: AppColors.blueGray,
     ),
-    button: TextStyle(
+    labelLarge: TextStyle(
       color: AppColors.white,
     ),
   ));
 
   static final dark = _defaultTheme.merge(const TextTheme(
-    headline3: TextStyle(
+    displaySmall: TextStyle(
       color: AppColors.lightGray,
     ),
-    button: TextStyle(
+    labelLarge: TextStyle(
       color: AppColors.gray,
     ),
   ));
 
   static const _defaultTheme = TextTheme(
-    bodyText1: TextStyle(
+    bodyLarge: TextStyle(
       fontWeight: FontWeight.normal,
       fontSize: 16,
     ),
-    bodyText2: TextStyle(
+    bodyMedium: TextStyle(
       fontWeight: FontWeight.w600,
       fontSize: 16,
     ),
-    subtitle1: TextStyle(
+    titleMedium: TextStyle(
       fontWeight: FontWeight.w600,
       fontSize: 13,
     ),
-    headline1: TextStyle(
+    displayLarge: TextStyle(
       fontWeight: FontWeight.w300,
       fontSize: 60,
     ),
-    headline2: TextStyle(
+    displayMedium: TextStyle(
       fontWeight: FontWeight.w600,
       fontSize: 30,
     ),
-    headline3: TextStyle(
+    displaySmall: TextStyle(
       fontWeight: FontWeight.w600,
       fontSize: 20,
     ),
-    headline4: TextStyle(
+    headlineMedium: TextStyle(
       fontWeight: FontWeight.normal,
       fontSize: 18,
     ),
-    button: TextStyle(
+    labelLarge: TextStyle(
       fontWeight: FontWeight.normal,
       fontSize: 18,
     ),

@@ -9,7 +9,7 @@ extension DisposableStreamSubscriton on StreamSubscription {
   }
 }
 
-abstract class Disposable {
+mixin class Disposable {
   final List<StreamSubscription> _subscriptions = [];
 
   @protected

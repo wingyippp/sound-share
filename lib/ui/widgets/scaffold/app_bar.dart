@@ -42,7 +42,7 @@ class DefaultAppBar extends PreferredSize {
           title!,
           style: Theme.of(context)
               .textTheme
-              .headline3!
+              .displaySmall!
               .copyWith(color: AppColors.white),
         ));
   }

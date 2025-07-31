@@ -28,7 +28,7 @@ class Synchronization {
 
   void _chunkStats(int i) {
     var duration =
-        (1000 * _audio.length.toDouble() / AudioStreamer.sampleRate.toDouble());
+        (1000 * _audio.length.toDouble() / _streamer.sampleRate.toDouble());
     var actualDuration = DateTime.now().millisecondsSinceEpoch -
         (started?.millisecondsSinceEpoch ?? 0);
     var maxSound = _audio.reduce(max);
@@ -36,7 +36,7 @@ class Synchronization {
     try {
       var firstBeep = _audio.firstWhere((element) => element > maxSound * 0.8);
       _miliseconds.add((((_audio.indexOf(firstBeep).toDouble() /
-                      AudioStreamer.sampleRate.toDouble() *
+          _streamer.sampleRate.toDouble() *
                       1000) /
                   duration) *
               actualDuration)
@@ -77,8 +77,9 @@ class Synchronization {
       androidWillPauseWhenDucked: true,
     ));
     if (await _session!.setActive(true)) {
+      final StreamSubscription<List<double>> subscription;
       try {
-        _streamer.start(_onAudio, _onError);
+        subscription = _streamer.audioStream.listen(_onAudio, onError: _onError);
       } catch (error) {
         throw Exception("Error recording");
       }
@@ -101,7 +102,7 @@ class Synchronization {
         }
       }
       try {
-        await _streamer.stop();
+        await subscription.cancel();
         await _player.stop();
       } catch (e) {
         return;

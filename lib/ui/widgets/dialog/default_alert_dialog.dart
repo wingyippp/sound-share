@@ -27,7 +27,7 @@ class DefaultAlertDialog extends StatelessWidget {
             child: DefaultTextStyle(
               style: Theme.of(context)
                   .textTheme
-                  .headline3!
+                  .displaySmall!
                   .copyWith(color: Theme.of(context).hintColor),
               textAlign: TextAlign.center,
               child: title!,
@@ -38,7 +38,7 @@ class DefaultAlertDialog extends StatelessWidget {
           DefaultTextStyle(
             style: Theme.of(context)
                 .textTheme
-                .headline3!
+                .displaySmall!
                 .copyWith(color: Theme.of(context).hintColor),
             textAlign: TextAlign.center,
             child: body ?? Container(),

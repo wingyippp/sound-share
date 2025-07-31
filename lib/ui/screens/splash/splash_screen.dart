@@ -21,11 +21,11 @@ class _SplashScreenState extends State<SplashScreen> {
           children: [
             Text(
               "Welcome to",
-              style: Theme.of(context).textTheme.headline3,
+              style: Theme.of(context).textTheme.displaySmall,
             ),
             Text(
               "SoundShare",
-              style: Theme.of(context).textTheme.headline2!.copyWith(
+              style: Theme.of(context).textTheme.displayMedium!.copyWith(
                     color: AppColors.primaryColor,
                   ),
             ),

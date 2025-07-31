@@ -45,7 +45,7 @@ class PrimaryFullButton extends StatelessWidget {
         child: child ??
             Text(
               text,
-              style: style ?? Theme.of(context).textTheme.button,
+              style: style ?? Theme.of(context).textTheme.labelLarge,
               textAlign: TextAlign.center,
             ),
       ),

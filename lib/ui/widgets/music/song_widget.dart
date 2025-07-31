@@ -72,7 +72,7 @@ class SongWidget extends StatelessWidget {
         (!inQueue || player.songList.indexOf(player.currentSong!) == index)
             ? AppColors.darkGray
             : AppColors.middleGray;
-    return Theme.of(context).textTheme.bodyText2!.copyWith(color: color);
+    return Theme.of(context).textTheme.bodyMedium!.copyWith(color: color);
   }
 
   TextStyle _getArtistStyle(BuildContext context) {
@@ -80,6 +80,6 @@ class SongWidget extends StatelessWidget {
         (!inQueue || player.songList.indexOf(player.currentSong!) == index)
             ? AppColors.primaryColor
             : AppColors.middleGray;
-    return Theme.of(context).textTheme.bodyText2!.copyWith(color: color);
+    return Theme.of(context).textTheme.bodyMedium!.copyWith(color: color);
   }
 }
