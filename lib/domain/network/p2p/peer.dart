@@ -2,7 +2,7 @@ import 'package:sound_share/common/utils/disposable.dart';
 import 'package:sound_share/domain/network/link/direct_connection.dart';
 import 'package:sound_share/domain/network/p2p/p2p_messages.dart';
 
-class Peer with Disposable {
+class Peer extends Disposable {
   final DirectConnection _communicationConnection;
   final DirectConnection _dataConnection;
 

@@ -52,7 +52,7 @@ class _PlayerScreenTimerState extends State<PlayerScreenTimer>
             "Clock offset: ${SynchronizedClock.instance.clockOffset.inMilliseconds}"),
         Text(
           timeFormat.format(SynchronizedClock.now()),
-          style: Theme.of(context).textTheme.bodyText2!.copyWith(
+          style: Theme.of(context).textTheme.bodyMedium!.copyWith(
                 fontFamily: 'Roboto',
               ),
         ),
@@ -76,7 +76,7 @@ class _PlayerScreenTimerState extends State<PlayerScreenTimer>
           text,
           style: Theme.of(context)
               .textTheme
-              .headline6!
+              .titleLarge!
               .copyWith(color: Colors.white),
         ),
       ),

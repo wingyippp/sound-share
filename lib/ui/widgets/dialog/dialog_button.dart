@@ -48,7 +48,7 @@ class _DialogButtonState extends State<DialogButton> {
               textAlign: TextAlign.center,
               style: Theme.of(context)
                   .textTheme
-                  .button!
+                  .labelLarge!
                   .copyWith(color: widget.action.type.color(context)),
             ),
           ),

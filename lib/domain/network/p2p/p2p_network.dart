@@ -43,7 +43,7 @@ abstract class MusicBufferListener {
   void onMusicAvailable(String peerId, ResourceAvailabilityMsg resource);
 }
 
-class P2pNetwork with Disposable {
+class P2pNetwork extends Disposable {
   final _peers = PeersContainer(TcpServer());
 
   final _receivedMessage = StreamController<P2pMessageEvent>.broadcast();

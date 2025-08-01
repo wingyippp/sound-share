@@ -9,7 +9,7 @@ import 'package:sound_share/domain/network/p2p/p2p_messages.dart';
 import 'package:sound_share/domain/network/p2p/peer.dart';
 import 'package:sound_share/domain/network/p2p/peers_incubator.dart';
 
-class PeersContainer with Disposable {
+class PeersContainer extends Disposable {
   final TcpServer _tcpServer;
   late final PeersIncubator _incubator = PeersIncubator(_tcpServer);
   final _peers = List<Peer>.empty(growable: true);

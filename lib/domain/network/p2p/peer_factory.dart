@@ -6,7 +6,7 @@ import 'package:sound_share/domain/network/link/tcp/tcp_connection_factory.dart'
 import 'package:sound_share/domain/network/link/tcp/tcp_server.dart';
 import 'package:sound_share/domain/network/p2p/peer.dart';
 
-class PeerFactory with Disposable {
+class PeerFactory extends Disposable {
   final TcpServer _tcpServer;
   final String remoteIp;
   Socket? _readSocket;

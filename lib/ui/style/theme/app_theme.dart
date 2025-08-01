@@ -16,8 +16,8 @@ class AppTheme {
       accentColor: AppColors.primaryColor,
       primarySwatch: Colors.yellow,
       cardColor: AppColors.white,
+      backgroundColor: AppColors.white,
     ),
-    backgroundColor: AppColors.white,
     scaffoldBackgroundColor: AppColors.white,
     appBarTheme: const AppBarTheme(
       color: AppColors.white,
@@ -46,8 +46,8 @@ class AppTheme {
       accentColor: AppColors.primaryColor,
       primarySwatch: Colors.yellow,
       cardColor: AppColors.darkGray,
+      backgroundColor: AppColors.black,
     ),
-    backgroundColor: AppColors.black,
     scaffoldBackgroundColor: AppColors.black,
     appBarTheme: const AppBarTheme(
       color: AppColors.black,

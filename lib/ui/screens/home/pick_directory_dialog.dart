@@ -73,7 +73,7 @@ class _PickDirectoryDialogState extends State<PickDirectoryDialog> {
                     padding: EdgeInsets.all(Paddings.static.m2),
                     child: Text(
                         _directory?.path != null ? _directory!.path : "...",
-                        style: Theme.of(context).textTheme.headline4),
+                        style: Theme.of(context).textTheme.headlineMedium),
                   ),
                 ),
                 SizedBox(height: Paddings.dynamic.m2),

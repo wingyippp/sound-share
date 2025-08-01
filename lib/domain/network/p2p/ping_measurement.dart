@@ -9,7 +9,7 @@ import 'package:sound_share/domain/network/p2p/p2p_network.dart';
 import 'package:sound_share/domain/network/p2p/synchronized_clock.dart';
 import 'package:uuid/uuid.dart';
 
-class PingMeasurement with Disposable {
+class PingMeasurement extends Disposable {
   final P2pNetwork _p2pNetwork;
 
   String _currentPingId = "";

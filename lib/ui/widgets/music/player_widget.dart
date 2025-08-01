@@ -116,7 +116,7 @@ class _PlayerWidgetState extends State<PlayerWidget> {
                       softWrap: false,
                       style: Theme.of(context)
                           .textTheme
-                          .bodyText1!
+                          .bodyLarge!
                           .copyWith(color: AppColors.white)),
                   Text(
                     widget.playerController.currentSong?.artist ?? "",
@@ -124,7 +124,7 @@ class _PlayerWidgetState extends State<PlayerWidget> {
                     softWrap: false,
                     style: Theme.of(context)
                         .textTheme
-                        .subtitle1!
+                        .titleMedium!
                         .copyWith(color: AppColors.secondary),
                   ),
                 ],

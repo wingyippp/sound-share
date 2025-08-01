@@ -6,7 +6,7 @@ import 'package:sound_share/domain/network/link/tcp/tcp_server.dart';
 import 'package:sound_share/domain/network/p2p/peer.dart';
 import 'package:sound_share/domain/network/p2p/peer_factory.dart';
 
-class PeersIncubator with Disposable {
+class PeersIncubator extends Disposable {
   final TcpServer _tcpServer;
   final _connectingPeers = List<PeerFactory>.empty(growable: true);
 

@@ -233,11 +233,11 @@ class _PlayerContentState extends State<PlayerContent> {
     return selected
         ? Theme.of(context)
             .textTheme
-            .headline3!
+            .displaySmall!
             .copyWith(color: AppColors.primaryColor)
         : Theme.of(context)
             .textTheme
-            .bodyText2!
+            .bodyMedium!
             .copyWith(color: AppColors.middleGray);
   }
 }
